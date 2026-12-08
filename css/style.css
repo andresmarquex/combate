@@ -1,0 +1,187 @@
+/* Reseteo y fuente base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: #f0f2f5;
+  color: #1a1a1a;
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* Secciones como tarjetas */
+section {
+  background: #ffffff;
+  padding: 24px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+  font-size: 24px;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+h2, h3 {
+  font-size: 18px;
+  color: #334155;
+  margin-bottom: 12px;
+}
+
+/* Opciones / Radio Buttons */
+.opciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.opciones label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.opciones label:hover {
+  background: #e2e8f0;
+}
+
+/* Botones */
+button {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 10px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+button:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* Sección Arena / Animación horizontal */
+#animacion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 240px;
+}
+
+.arena {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  width: 100%;
+  height: 220px;
+}
+
+.caja-eleccion {
+  flex: 1;
+  height: 100%;
+  border: 2px dashed #cbd5e1;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8fafc;
+  transition: all 0.3s ease;
+}
+
+.caja-eleccion .titulo {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.caja-eleccion .emoji {
+  font-size: 48px;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.caja-eleccion .nombre-opcion {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+/* Pantalla de combate (Cuenta regresiva) */
+#pantalla-combate {
+  width: 100%;
+  height: 220px;
+  background-color: #0f172a;
+  color: #facc15;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+}
+
+#pantalla-combate h2 {
+  font-size: 32px;
+  color: #facc15;
+  margin: 0;
+}
+
+#cuenta-regresiva {
+  font-size: 64px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Estadísticas */
+#estadistica ul {
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+#estadistica li {
+  padding: 6px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 14px;
+}
+
+/* Ganador y Perdedor */
+.perdedor {
+  filter: grayscale(100%);
+  opacity: 0.4;
+  text-decoration: line-through;
+  background-color: #e2e8f0 !important;
+}
+
+.ganador {
+  border: 3px solid #facc15 !important;
+  background-color: #fefce8 !important;
+  box-shadow: 0 0 16px rgba(250, 204, 21, 0.5);
+  transform: scale(1.02);
+}
+
+.oculto {
+  display: none !important;
+}

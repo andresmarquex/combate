@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Piedra, Papel, Tijera, Lagarto, Alien</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- Section Bienvenida -->
+  <section id="bienvenida">
+    <h1>Piedra, Papel, Tijera, Lagarto, Alien</h1>
+    <p>¡Elige tu arma y compite contra la computadora!</p>
+  </section>
+
+  <!-- Section Combate (Formulario de selección) -->
+  <section id="combate">
+    <form id="game-form">
+      <div class="opciones">
+        <label><input type="radio" name="opcion" value="piedra" checked> 🪨 Piedra</label>
+        <label><input type="radio" name="opcion" value="papel"> 📄 Papel</label>
+        <label><input type="radio" name="opcion" value="tijera"> ✂️ Tijera</label>
+        <label><input type="radio" name="opcion" value="lagarto"> 🦎 Lagarto</label>
+        <label><input type="radio" name="opcion" value="alien"> 👽 Alien</label>
+      </div>
+      <button type="button" id="btn-seleccionar">Seleccionar</button>
+    </form>
+  </section>
+
+  <!-- Section Animación de Combate -->
+  <section id="animacion">
+    <div class="arena">
+      <div id="caja-jugador" class="caja-eleccion">
+        <span class="titulo">Jugador</span>
+        <span class="emoji" id="emoji-jugador">❓</span>
+        <span class="nombre-opcion" id="nombre-jugador">-</span>
+      </div>
+      <div id="caja-computador" class="caja-eleccion">
+        <span class="titulo">Computador</span>
+        <span class="emoji" id="emoji-computador">❓</span>
+        <span class="nombre-opcion" id="nombre-computador">-</span>
+      </div>
+    </div>
+    
+    <!-- Pantalla negra de combate (Paso 3) -->
+    <div id="pantalla-combate" class="oculto">
+      <h2>¡COMBATE!</h2>
+      <div id="cuenta-regresiva">3</div>
+    </div>
+  </section>
+
+  <!-- Section Resultado de la tirada -->
+  <section id="resultado">
+    <h3>Última Jugada</h3>
+    <p><strong>Tu selección:</strong> <span id="res-jugador">-</span></p>
+    <p><strong>Computadora:</strong> <span id="res-computadora">-</span></p>
+    <p><strong>Resultado:</strong> <span id="res-ganador">Esperando jugada...</span></p>
+  </section>
+
+  <!-- Section Estadísticas -->
+  <section id="estadistica">
+    <h3>Estadísticas</h3>
+    <ul>
+      <li>Puntaje Jugador: <span id="puntaje-jugador">0</span></li>
+      <li>Puntaje Computadora: <span id="puntaje-computadora">0</span></li>
+      <li>Empates: <span id="total-empates">0</span></li>
+      <li>Partidas Jugadas: <span id="total-partidas">0</span></li>
+    </ul>
+    <button type="button" id="btn-reiniciar">Volver a jugar</button>
+  </section>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
